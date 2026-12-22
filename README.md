@@ -13,7 +13,7 @@ Brand identity, logo and visual design projects by Faisal Shahzad.
 | 05 | Banque Privée 1924 - Brand Identity & Heraldic Crest System | Brand identity for a centennial private banking sanctuary with a deconstructed heraldic crest on a 12-column Swiss grid, four crest variants, a five-colour system with Pantone values, three-typeface rules, and debossed seal and stationery mockups | Graphic Design, Brand Identity, Heraldic Crest, React, TypeScript | [05-banque-privee-1924-brand-identity.html](05-banque-privee-1924-brand-identity.html) |
 | 06 | KINETIC Autonomous Systems - Brand Identity & Vector Engine | Brand identity for an autonomous humanoid robotics foundry with a precision logo mark built on a golden ratio vector path blueprint, a colour and surface matrix, brand guidelines sheet, lockup customizer, vector export, and in-situ showcase | Graphic Design, Brand Identity, Vector Logo, React, TypeScript | [06-kinetic-autonomous-systems.html](06-kinetic-autonomous-systems.html) |
 | 07 | Aurore D'Or - Luxury Brand Identity & Packaging Portfolio | Brand identity and packaging portfolio for a fictional French haute parfumerie house with six key visuals (hero flacon, brass cap detail, rigid box, heritage collection trio, editorial print ad, stationery suite), detailed spec sheets, brand system and olfactory pyramid views, autoplay, inspector panel, present mode, and an 8K loupe zoom | Graphic Design, Brand Identity, Packaging Design, React, TypeScript | [07-aurore-dor-brand-portfolio.html](07-aurore-dor-brand-portfolio.html) |
-| 08 | Ambre Solaire - Sunlit Terracotta Essence | Luxury fragrance branding deck: terracotta flacon, hammered bronze cap, recycled pulp packaging and desert resort suite, shown as 6 interactive slides | <your tools> | [08-ambre-solaire-sunlit-terracotta-essence.html](08-ambre-solaire-sunlit-terracotta-essence.html) |
+| 08 | Ambre Solaire - Sunlit Terracotta Essence | Luxury fragrance branding deck: terracotta flacon, hammered bronze cap, recycled pulp packaging and desert resort suite, shown as 6 interactive slides | Graphic Design, Brand Identity | [08-ambre-solaire-sunlit-terracotta-essence.html](08-ambre-solaire-sunlit-terracotta-essence.html) |
 | 09 | Valois & Terre - Luxury Graphic Design Portfolio | Luxury perfume advertising portfolio: olive glass flacon, gold foil and cork packaging, desert, botanical, marble and water-splash campaigns, shown as 20 interactive campaign cards with lightbox | Google AI Studio, React, Vite, Tailwind CSS | [09-valois-terre-luxury-graphic-design.html](09-valois-terre-luxury-graphic-design.html) |
 | 10 | Haute Archive - Luxury Fashion Advertising Campaigns | Portfolio of 20 ultra-premium USA and UK luxury fashion advertising campaigns, with editorial art direction, lookbook, campaign cards with lightbox, and individual PNG export | Google AI Studio, React, Vite, Tailwind CSS, Gemini API | [10-haute-archive-_-luxury-fashion-advertising-campaigns.html](10-haute-archive-_-luxury-fashion-advertising-campaigns.html) |
 | 11 | Aurelle Skin - Luxury Skincare Design Portfolio | Portfolio of 20 premium luxury skincare advertising plates (1600x1200, 4:3), covering brand identity, beauty campaigns, packaging and print, and product posters, with a plate gallery, lightbox and individual image export | Google AI Studio, React, Vite, Tailwind CSS, Gemini API | [11-aurelle-skin-luxury-skincare-design-portfolio.html](11-aurelle-skin-luxury-skincare-design-portfolio.html) |
@@ -23,6 +23,7 @@ Brand identity, logo and visual design projects by Faisal Shahzad.
 | 15 | Botanéa Organics - Brand & Advertising Portfolio | Portfolio of 20 luxury natural beauty plates (1600x1200, 4:3), covering brand identity, packaging, and editorial campaigns, with a brand identity section, plate gallery, lightbox and individual image export | Google AI Studio, React, Vite, Tailwind CSS, Gemini API | [15-botanea-organics-_-brand-_-advertising-portfolio.html](15-botanea-organics-_-brand-_-advertising-portfolio.html) |
 
 ## Screenshots
+
 
 ### 01 - Architectural Practice - Brutalist Brand Identity
 
@@ -66,6 +67,7 @@ Brand identity, logo and visual design projects by Faisal Shahzad.
 
 ![Architectural Seal](01-architectural-practice-brutalist-brand-identity-8-vector-architectural-seal.png)
 
+
 ### 02 - Spatial Labs - Brand Identity Studio
 
 **1. Tesseract (0.0s)**
@@ -102,6 +104,7 @@ er-attachments/assets/5306a351-3a3a-496c-9872-7d95d7aa026f" />
 
 ![Olfactory Alchemy](03-screenshots/5-olfactory-alchemy.png)
 
+
 ### 03 - Maison Botanique - Graphic Artworks
 
 **1. Master Identity & Monogram**
@@ -118,6 +121,7 @@ er-attachments/assets/5306a351-3a3a-496c-9872-7d95d7aa026f" />
 <img width="1024" height="1024" alt="03-maison-botanique-haute-parfumerie-brand-identity-graphic-03-letterpress-stationery (1)" src="https://github.com/user-attachments/assets/8bd22b01-199b-437d-b5b3-a55da91eee63" />
 
 ![Letterpress Stationery](03-graphics/3-letterpress-stationery.jpg
+
 
 ### 04 - Chroma Kinetic - Avant-Garde Liquid Chrome Identity Studio
 
@@ -175,6 +179,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 
 ![Botanical Distillation](03-graphics/4-botanical-distillation.jpg)
 
+
 ### 05 · Banque Privée 1924: Brand Identity & Heraldic Crest System
 
 ![05 Cover](05-banque-privee-1924-brand-identity/05-banque-privee-1924-01-cover.png)
@@ -189,26 +194,28 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 ![05 Seal and Stationery](05-banque-privee-1924-brand-identity/05-banque-privee-1924-04-seal-stationery.png)
 <img width="2288" height="1198" alt="05-banque-privee-1924-04-seal-stationery" src="https://github.com/user-attachments/assets/daa9ff9a-2e71-43a6-8c1d-780bceb7b3a6" />
 
+
 ### 06 KINETIC Autonomous Systems - Brand Identity & Vector Engine
 
 
-1. ![1](06-kinetic-01-master-emblem.png)<img width="1440" height="990" alt="1" src="https://github.com/user-attachments/assets/001ab21a-04b1-4b27-932d-4414bf9d951b" />
+1. <img width="1440" height="990" alt="1" src="https://github.com/user-attachments/assets/001ab21a-04b1-4b27-932d-4414bf9d951b" />
 
-2. ![2](06-kinetic-02-brand-lockup-typography.png)<img width="1440" height="919" alt="2" src="https://github.com/user-attachments/assets/131d6d57-e4da-4ca1-b69c-19351ba04bc1" />
+2. <img width="1440" height="919" alt="2" src="https://github.com/user-attachments/assets/131d6d57-e4da-4ca1-b69c-19351ba04bc1" />
 
-3. ![3](06-kinetic-03-colour-surface-system.png)<img width="1440" height="1005" alt="3" src="https://github.com/user-attachments/assets/285c13b3-4113-4d08-81d0-90d9d341fc23" />
+3. <img width="1440" height="1005" alt="3" src="https://github.com/user-attachments/assets/285c13b3-4113-4d08-81d0-90d9d341fc23" />
 
-4. ![4](06-kinetic-04-in-situ-showcase.png)<img width="1440" height="1034" alt="4" src="https://github.com/user-attachments/assets/be993901-bea3-442f-ae51-725fd6b990e7" />
+4. <img width="1440" height="1034" alt="4" src="https://github.com/user-attachments/assets/be993901-bea3-442f-ae51-725fd6b990e7" />
 
-5. ![5](06-kinetic-05-ai-prompt-suite.png)<img width="1440" height="801" alt="5" src="https://github.com/user-attachments/assets/aba2abb7-5b53-4f88-89d4-f9e0cf266027" />
+5. <img width="1440" height="801" alt="5" src="https://github.com/user-attachments/assets/aba2abb7-5b53-4f88-89d4-f9e0cf266027" />
 
-6. ![6](06-kinetic-06-brand-guidelines-sheet.png)<img width="1440" height="678" alt="6" src="https://github.com/user-attachments/assets/18fe8486-d753-4f30-a994-1896b656e277" />
+6. <img width="1440" height="678" alt="6" src="https://github.com/user-attachments/assets/18fe8486-d753-4f30-a994-1896b656e277" />
 
-7. ![7](06-kinetic-01-foundry-cleanroom-hero.png)<img width="1376" height="768" alt="7" src="https://github.com/user-attachments/assets/e1de43f8-8afa-4758-be95-6d336e38ba39" />
+7. <img width="1376" height="768" alt="7" src="https://github.com/user-attachments/assets/e1de43f8-8afa-4758-be95-6d336e38ba39" />
 
-8. ![8](06-kinetic-02-humanoid-logo-mark.png)<img width="1024" height="1024" alt="8" src="https://github.com/user-attachments/assets/ed11be68-b486-4dd4-bef8-7d431235c3ff" />
+8. <img width="1024" height="1024" alt="8" src="https://github.com/user-attachments/assets/ed11be68-b486-4dd4-bef8-7d431235c3ff" />
 
-9. ![9](06-kinetic-03-robotics-sensor-macro.png)<img width="1024" height="1024" alt="9" src="https://github.com/user-attachments/assets/cadf49c5-2e8a-4bcd-9f71-ce22f6663933" />
+9. <img width="1024" height="1024" alt="9" src="https://github.com/user-attachments/assets/cadf49c5-2e8a-4bcd-9f71-ce22f6663933" />
+
 
 ### 07 Aurore D'Or - Luxury Brand Identity & Packaging Portfolio
 
@@ -232,6 +239,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 <img width="1440" height="1100" alt="07-aurore-06-stationery-blotter-suite" src="https://github.com/user-attachments/assets/939e8757-31df-4b4c-b787-abf41a8092ae" />
 
    
+
 ### 08 Screenshots
 
 ![08 Ambre Solaire - 01 Hero Terracotta and Glass Flacon](08-ambre-solaire-sunlit-terracotta-essence-01-hero-terracotta-flacon.png)
@@ -251,6 +259,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 
 ![08 Ambre Solaire - 06 Resort Amenity Scent Suite](08-ambre-solaire-sunlit-terracotta-essence-06-resort-amenity-suite.png)
 <img width="1600" height="1200" alt="Ambre_Solaire_Slide_06_1600x1200" src="https://github.com/user-attachments/assets/765f8e1f-4b33-4b6a-8c15-69dde520bf89" />
+
 
 ### 09 Screenshots
 
@@ -285,6 +294,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 ![09 Valois & Terre - 08 Aurora Aqua Water Splash](09-valois-et-terre-08-water-splash.png)
 <img ... 08 ... />
 <img width="1200" height="896" alt="water_droplets_splash" src="https://github.com/user-attachments/assets/c48dfabf-a5d8-4fb7-9087-99a48cb04a31" />
+
 
 ### 10 Screenshots
 
@@ -367,6 +377,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 ![10 Haute Archive - 20 Signature Million-Dollar Fashion Campaign](10-haute-archive-20-signature-million-dollar-fashion-campaign.png)
 <img ... 20 ... />
 <img width="1200" height="896" alt="Fashion_Design_01" src="https://github.com/user-attachments/assets/9bfd1375-3498-4810-ad5f-c1880393e324" />
+
 
 ### 11 Screenshots
 
@@ -451,6 +462,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 <img width="1600" height="1200" alt="aurelle-skin-20-complete-brand-identity-1600x1200" src="https://github.com/user-attachments/assets/7c352229-5381-4ea4-af11-2752b63e9b5f" />
 
 
+
 ### 12 Screenshots
 
 ![12 Velveté Cosmetics - 01 VELVETÉ COSMETICS Luxury Logo Presentation](12-velvete-cosmetics-01-velvete-cosmetics-luxury-logo-presentation.png)
@@ -532,6 +544,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 ![12 Velveté Cosmetics - 20 Complete VELVETÉ COSMETICS Brand Identity Showcase](12-velvete-cosmetics-20-complete-velvete-cosmetics-brand-identity-showcase.png)
 <img ... 20 ... />
 <img width="1600" height="1200" alt="velvete-20-complete-brand-identity-showcase-1600x1200" src="https://github.com/user-attachments/assets/d067656d-b8ea-4563-9201-c50fac31d0d9" />
+
 
 ### 13 Screenshots
 
@@ -615,6 +628,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 <img ... 20 ... />
 <img width="1600" height="1200" alt="elora-beauty-20-complete-brand-identity-monograph-1600x1200" src="https://github.com/user-attachments/assets/3633582c-2b37-423d-9bfb-a0ea93e295d2" />
 
+
 ### 14 Screenshots
 
 ![14 Noiré Parfum - 01 NOIRÉ PARFUM Luxury Logo Design](14-noire-parfum-01-noire-parfum-luxury-logo-design.png)
@@ -696,6 +710,7 @@ ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="h
 ![14 Noiré Parfum - 20 Complete NOIRÉ PARFUM Brand Identity Presentation](14-noire-parfum-20-complete-noire-parfum-brand-identity-presentation.png)
 <img ... 20 ... />
 <img width="1600" height="1200" alt="20-noire-parfum-complete-brand-identity-1600x1200" src="https://github.com/user-attachments/assets/9f411a9e-884d-456f-b589-ae117ed48a03" />
+
 
 ### 15 Screenshots
 
