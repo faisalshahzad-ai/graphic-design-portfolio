@@ -86,7 +86,6 @@ Brand identity, logo and visual design projects by Faisal Shahzad.
 <img width="1320" height="1322" alt="6-perspective-50mm" src="https://github.com/user-attachments/assets/80ce0cf9-6dd6-4b8f-9c89-844cfd0862ec" />
 
 
-er-attachments/assets/5306a351-3a3a-496c-9872-7d95d7aa026f" />
 
 
 
@@ -103,7 +102,6 @@ er-attachments/assets/5306a351-3a3a-496c-9872-7d95d7aa026f" />
 **3. Letterpress Stationery**
 <img width="1024" height="1024" alt="03-maison-botanique-haute-parfumerie-brand-identity-graphic-03-letterpress-stationery (1)" src="https://github.com/user-attachments/assets/8bd22b01-199b-437d-b5b3-a55da91eee63" />
 
-![Letterpress Stationery](03-graphics/3-letterpress-stationery.jpg
 
 
 ### 04 - Chroma Kinetic - Avant-Garde Liquid Chrome Identity Studio
@@ -148,7 +146,6 @@ er-attachments/assets/5306a351-3a3a-496c-9872-7d95d7aa026f" />
 <img width="1024" height="594" alt="10-digital-billboard" src="https://github.com/user-attachments/assets/dab4abe0-3c4c-4b67-af48-8702a68ffaf9" />
 
 
-ue-haute-parfumerie-brand-identity-graphic-04-botanical-distillation (1)" src="https://github.com/user-attachments/assets/a30b6636-ccf7-4cfc-a157-affe1d6847a2" />
 
 
 
